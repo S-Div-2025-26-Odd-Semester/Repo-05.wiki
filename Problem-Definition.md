@@ -5,17 +5,17 @@ Need statement:
 |-----|--------|------|---------|--------|----------|
 |1|what is the budget|5000|||:white_check_mark:|
 |2|what will be the size of the model|less than 0.8 cubic feet|||:white_check_mark:|
-|3|what are moments of the bot|walking,bowing,tray-holding,small nod,serving||:white_check_mark:||
+|3|what are movements of the bot|walking,bowing,tray-holding,small nod,serving||:white_check_mark:||
 |4|Can it display friendly face of emoji|yes using a led display||:white_check_mark:||
 |5|will it have a balanced posture|yes|:white_check_mark:|||
 |6|what microcontroller will it use|Esp32 microcontroller||:white_check_mark:||
-|7|will the it wifi/bluethooth connectivity|yes,built in Esp32||:white_check_mark:||
+|7|will it have wifi/bluethooth connectivity|yes,built in Esp32||:white_check_mark:||
 |8|How will be the bot controlled|Mobile app/portal||:white_check_mark:||
 |9|will the bot have slim or fat design|fat|:white_check_mark:|||
 |10|What should the bot look like|vibrant,funky design,visually appealing|:white_check_mark:|||
-|11|how will the bot balance the tray with arms|parallel linkage system||:white_check_mark:||
-|12|how will be the bot powered|power cord|||:white_check_mark:|
-|13|is it easilt portable|yes|:white_check_mark:|||
+|11|how will the bot balance the tray with its arms|parallel linkage system||:white_check_mark:||
+|12|how will be the bot be powered|power cord|||:white_check_mark:|
+|13|is it easily portable|yes|:white_check_mark:|||
 |14|will it have voice assistant|no||:white_check_mark:||
 |15|what is the body material|acrylic and foam||:white_check_mark:||
 |16|will the bot have collision avoidance system|no||:white_check_mark:||
