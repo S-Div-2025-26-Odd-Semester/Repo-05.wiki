@@ -1,7 +1,7 @@
 Need statement:
               Waiter bot
 # 3.1 Question and answer
-|SI.no|Question|Answer|Objective|Function|constraint|
+|Sl.no|Question|Answer|Objective|Function|constraint|
 |-----|--------|------|---------|--------|----------|
 |1|what is the budget|5000|||:white_check_mark:|
 |2|what will be the size of the model|less than 0.8 cubic feet|||:white_check_mark:|
@@ -23,7 +23,7 @@ Need statement:
 
 # 3.2 Identifying client's objectives
 
-|SI.no|Objectives|
+|Sl.no|Objectives|
 |-----|----------|
 |1|balanced posture|
 |2|fat design|
@@ -39,19 +39,19 @@ Design a funky visually appealing waiter themed bot, ensuring it has a balanced 
 
 
 # 3.3 Identifying  Client's Constraints
-|SI.no|Constraints|
+|Sl.no|Constraints|
 |-----|-----------|
 |1|dimensions less than 0.8 cubic feet|
 |2|powered via power cord|
 |3|budget of rupees 5000|
 
 # Problem Definition version 1.2
-design a bot which has dimensions less than 0.8 cubic feet under a budget of rs 5000. it is to be powered via power cord.
+design a bot which has dimensions less than 0.8 cubic feet under a budget of rs 5000. It is to be powered via power cord.
 
 
 
 # Establishing the functions
-|SI.no|Functions|
+|Sl.no|Functions|
 |-----|---------|
 |1|movements-walking,bowing,tray holding,seving gesture|
 |2|displays a friendly face using LCD|
