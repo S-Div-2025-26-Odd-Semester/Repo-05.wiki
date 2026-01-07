@@ -1,4 +1,4 @@
-|Sl No.|Components|Description|Links|Image|
+|Sl No.2|Components|Description|Links|Image|
 |------|----------|-----------|-----|-----|
 |1.|ESP32|The ESP32 would be the central controller, running the code that orchestrates all the bot's movements and actions.|https://randomnerdtutorials.com/getting-started-with-esp32/|![alt](https://m.media-amazon.com/images/I/61MDW+U+rvL.jpg)|
 |2.|Servo Motors|These provide precise control over position, velocity, and acceleration, allowing for smooth, stable, and accurate movements.|https://youtu.be/U9ZYHRlxTvs?si=SXfTlajGpk1VF0pG|![alt](https://www.electronicwings.com/storage/PlatformSection/TopicContent/134/icon/Servo%20Motor.jpg)|
