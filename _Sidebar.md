@@ -3,5 +3,5 @@
 * [[Problem Definition]]
 * [[Concept Generation]]
 * [[Concept Evaluation and Product Architecture]]
-* [[Pertinent Information Gathering]]
 * [[Introduction]]
+* [[Pertinent Information Gathering]]
